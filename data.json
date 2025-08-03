@@ -1,0 +1,19 @@
+Univariate Plot (1 variable)
+
+histogram - good for showing general distribution features of dataset variables(single variable at a time)
+boxplot- to see how well by data is distributed in dataset
+pie Chart - use to show the distibution/contribution of a data in a dataset (totle percentage should be 100%)
+
+
+
+Bivariate Plot (2 variable)
+
+barplot - x-axis categorical & y-axis numerical data
+scatterplot - used to find co-relation between them
+
+
+
+Central Tendency
+mean,mediam.mode
+
+
